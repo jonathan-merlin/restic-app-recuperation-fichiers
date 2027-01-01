@@ -1,0 +1,11 @@
+# Résultat des constructions
+/build/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Réglages personnels de Claude Code
+.claude/settings.local.json

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 150 490 520">
+  <circle cx="305" cy="395" r="241" fill="#cee1fa"/>
+  <ellipse cx="305" cy="650" rx="204" ry="16" fill="#aecbf5"/>
+  <!-- Dossier -->
+  <path d="M116 452 90.500 322q-2.500-12 9-14.500L148 297l18 13 94-19v161z" fill="#4b98ea"/>
+  <path d="M116 452 96 352q-1-9 8-12l156-33v145z" fill="#a5d0fa"/>
+  <path d="M116 452 97.500 354 260 322v130z" fill="#7db8f7"/>
+  <!-- Photo -->
+  <path d="M370 267l130 23q13 2 11 14l-26 148H370z" fill="#fff"/>
+  <path d="M370 280l120 22q8 1.500 7 9l-15 89q-2 9-10 7.500L370 389z" fill="#a9d3f8"/>
+  <path d="M370 357l33-25 20 28 21-13 37 50-.5 4q-2 8-10 6.500L370 389z" fill="#41805f"/>
+  <circle cx="465" cy="323" r="12.500" fill="#ffdc85"/>
+  <!-- Document -->
+  <path d="M236 452V216q0-12 12-12h89l40 39v209z" fill="#fff"/>
+  <path d="M337 204v27q0 12 12 12h28z" fill="#d6e2f5"/>
+  <rect x="257" y="265" width="96" height="10" rx="5" fill="#0a64d8"/>
+  <g fill="#d1ddec">
+    <rect x="257" y="290" width="99" height="7.500" rx="3.700"/><rect x="257" y="309.500" width="85" height="7.500" rx="3.700"/>
+    <rect x="257" y="329" width="99" height="7.500" rx="3.700"/><rect x="257" y="349" width="63" height="7.500" rx="3.700"/>
+    <rect x="257" y="378" width="99" height="7.500" rx="3.700"/><rect x="257" y="398" width="77" height="7.500" rx="3.700"/>
+  </g>
+  <!-- Boîte -->
+  <path d="M116 480h378v145q0 24-24 24H140q-24 0-24-24z" fill="#0a64d8"/>
+  <path d="M438 480h56v145q0 24-24 24h-32z" fill="#0855ba"/>
+  <rect x="97" y="452" width="416" height="39.500" rx="8" fill="#0855ba"/>
+  <path d="M97 479v-19q0-8 8-8h400q8 0 8 8v19z" fill="#2b80ef"/>
+  <circle cx="305" cy="568" r="44" fill="#fff"/>
+  <path d="M293 565v-9a12 12 0 0 1 24 0v9" fill="none" stroke="#0a64d8" stroke-width="6"/>
+  <rect x="284" y="562" width="42" height="30" rx="7" fill="#0a64d8"/>
+  <circle cx="305" cy="576" r="4" fill="#fff"/>
+</svg>
