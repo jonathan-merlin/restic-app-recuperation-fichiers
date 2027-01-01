@@ -2,6 +2,14 @@
 
 **Déchiffre tes sauvegardes [restic](https://restic.net) et récupère tes fichiers en quelques clics, sans taper une seule commande.**
 
+<p align="center">
+  <a href="https://github.com/jonathan-merlin/restic-app-recuperation-fichiers/releases/latest/download/Recuperer-mes-fichiers-mac.zip"><img src="docs/boutons/mac.svg" alt="Obtenir pour Mac" width="290"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/jonathan-merlin/restic-app-recuperation-fichiers/releases/latest/download/Recuperer-mes-fichiers-windows.zip"><img src="docs/boutons/windows.svg" alt="Obtenir pour Windows" width="290"></a>
+</p>
+
+<p align="center">Gratuit, sans installation : ouvre le zip et lance l'application. Un avertissement s'affiche <a href="#premier-lancement">au premier lancement</a>.</p>
+
 restic protège très bien les sauvegardes, mais les relire demande un terminal et de bonnes commandes. Le jour d'une panne, c'est le pire moment pour les apprendre. Cette application pour macOS et Windows s'en charge : choisis le dossier chiffré, saisis ton mot de passe, et tes fichiers apparaissent en clair, comme dans le Finder ou l'Explorateur.
 
 ![Les fichiers déchiffrés, affichés comme dans un explorateur](docs/captures/explorateur.png)
